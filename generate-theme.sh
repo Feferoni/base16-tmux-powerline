@@ -15,7 +15,7 @@ set -g status-interval 1
 set -g status-style 'fg=#${color21//\//},bg=#${color18//\//}'
 set -g status-left-style 'bg=default,fg=default'
 set -g status-left-length 150
-set -g status-left "#[fg=#${color18//\//},bg=#${color02//\//},bold] #S #[fg=#${color02//\//},bg=#${color19//\//},nobold]#[fg=#${color21//\//},bg=#${color19//\//}] #(whoami) #[fg=#${color19//\//},bg=#${color20//\//}]#[fg=#${color15//\//},bg=#${color20//\//}] #I:#P #[fg=#${color20//\//},bg=default,nobold] #{pane_current_command}"
+set -g status-left "#[fg=#${color18//\//},bg=#${color02//\//},bold] #S #[fg=#${color02//\//},bg=#${color19//\//},nobold]#[fg=#${color21//\//},bg=#${color19//\//}] #(whoami) #{?@work,#[fg=#${color19//\//}]#[bg=#${color03//\//}]#[fg=#${color18//\//}]#[bold] WORK #[nobold]#[fg=#${color03//\//}],#[fg=#${color19//\//}]}#[bg=#${color20//\//}]#[fg=#${color15//\//},bg=#${color20//\//}] #I:#P #[fg=#${color20//\//},bg=default,nobold] #{pane_current_command}"
 set -g status-right-style 'bg=default,fg=default'
 set -g status-right-length 150
 set -g status-right "#[fg=#${color06//\//}] #{pane_current_path} #[fg=#${color20//\//},bg=default]#[fg=#${color15//\//},bg=#${color20//\//}] %H:%M:%S #[fg=#${color19//\//},bg=#${color20//\//}]#[fg=#${color21//\//},bg=#${color19//\//}] %d-%b-%y #[fg=#${color06//\//},bg=#${color19//\//}]#[fg=#${color18//\//},bg=#${color06//\//},bold] #H#{?#{e|>=:#{client_width},150},@#($CURRENT_DIR/ip_address.sh),} "
